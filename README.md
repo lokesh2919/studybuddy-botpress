@@ -5,7 +5,7 @@ AI final project for **SDG 4: Quality Education**, built with Botpress.
 **Author:** Lokesh Goregaonkar
 S.Y. B.Sc. (AIML), MAEER's MIT Arts, Commerce & Science College, Alandi, Pune
 
-**Live chatbot:** [PASTE YOUR BOTPRESS WEBCHAT LINK HERE]
+**Live chatbot:** [(https://vdk-viber-runtime-prod.bot.botpress.host/edge/?botId=21de5114-037d-46e1-8585-cf4f4eb9a77c)]
 
 ## Problem
 Many students cannot afford private tutors, and teachers in crowded classrooms cannot give every student individual attention. Doubts pile up and the learning gap widens.
